@@ -1,9 +1,8 @@
 
 {
   "projeto": "SócioFan",
-  "versao": 2,
+  "versao": 3,
   "atualizado_em": "2026-12-24",
-  "descricao": "Cadastro de clubes brasileiros e seus programas oficiais de socio-torcedor.",
   "pasta_escudos": "escudos/",
   "clubes": [
     {
@@ -11,140 +10,163 @@
       "estado": "RJ",
       "programa": "Nação Sócio-Torcedor",
       "url": "https://www.flamengo.com.br/seja-socio",
-      "escudo": "escudos/flamengo.png"
+      "escudo": "escudos/flamengo.png",
+      "escudo_url": "https://storage.googleapis.com/crf-strapi-media-hml/hub_footer_brand_logo_e8dee4fa77/hub_footer_brand_logo_e8dee4fa77.svg",
+      "fonte_escudo": "https://www.flamengo.com.br/seja-socio"
     },
     {
       "clube": "Corinthians",
       "estado": "SP",
       "programa": "Fiel Torcedor",
       "url": "https://www.fieltorcedor.com.br/",
-      "escudo": "escudos/corinthians.png"
+      "escudo": "escudos/corinthians.png",
+      "fonte_escudo": "https://www.corinthians.com.br/"
     },
     {
       "clube": "Palmeiras",
       "estado": "SP",
       "programa": "Avanti Palmeiras",
       "url": "https://www.palmeiras.com.br/avanti/",
-      "escudo": "escudos/palmeiras.png"
+      "escudo": "escudos/palmeiras.png",
+      "escudo_url": "https://palmeiras.com.br/wp-content/uploads/2020/06/escudo-palmeiras-atual.png",
+      "fonte_escudo": "https://www.palmeiras.com.br/simbolos/"
     },
     {
       "clube": "São Paulo",
       "estado": "SP",
       "programa": "Sócio Torcedor",
       "url": "https://sociotorcedor.com.br/",
-      "escudo": "escudos/sao-paulo.png"
+      "escudo": "escudos/sao-paulo.png",
+      "escudo_url": "https://www.spfcpedia.com.br/logos/vetores/sao-paulo-fc_1985.png",
+      "fonte_escudo": "https://www.saopaulofc.net/o-clube/simbolos/"
     },
     {
       "clube": "Santos",
       "estado": "SP",
       "programa": "Sócio Rei",
       "url": "https://sociorei.com/",
-      "escudo": "escudos/santos.png"
+      "escudo": "escudos/santos.png",
+      "fonte_escudo": "https://www.santosfc.com.br/"
     },
     {
       "clube": "Vasco da Gama",
       "estado": "RJ",
       "programa": "Sócio Gigante",
       "url": "https://sociogigante.com/",
-      "escudo": "escudos/vasco.png"
+      "escudo": "escudos/vasco.png",
+      "fonte_escudo": "https://vasco.com.br/"
     },
     {
       "clube": "Botafogo",
       "estado": "RJ",
       "programa": "Camisa 7",
       "url": "https://camisa7.botafogo.com.br/",
-      "escudo": "escudos/botafogo.png"
+      "escudo": "escudos/botafogo.png",
+      "fonte_escudo": "https://www.botafogo.com.br/simbolos"
     },
     {
       "clube": "Fluminense",
       "estado": "RJ",
       "programa": "Sócio Futebol",
       "url": "https://nense.com.br/",
-      "escudo": "escudos/fluminense.png"
+      "escudo": "escudos/fluminense.png",
+      "fonte_escudo": "https://www.fluminense.com.br/"
     },
     {
       "clube": "Grêmio",
       "estado": "RS",
       "programa": "Sócio Torcedor Grêmio",
       "url": null,
-      "escudo": "escudos/gremio.png"
+      "escudo": "escudos/gremio.png",
+      "fonte_escudo": "https://gremio.net/"
     },
     {
       "clube": "Internacional",
       "estado": "RS",
       "programa": "Sócio Colorado",
       "url": "https://socio.internacional.com.br/",
-      "escudo": "escudos/internacional.png"
+      "escudo": "escudos/internacional.png",
+      "fonte_escudo": "https://www.internacional.com.br/"
     },
     {
       "clube": "Cruzeiro",
       "estado": "MG",
       "programa": "Sócio 5 Estrelas",
       "url": "https://socio.cruzeiro.com.br/",
-      "escudo": "escudos/cruzeiro.png"
+      "escudo": "escudos/cruzeiro.png",
+      "fonte_escudo": "https://www.cruzeiro.com.br/"
     },
     {
       "clube": "Atlético Mineiro",
       "estado": "MG",
       "programa": "Galo na Veia",
       "url": "https://galonaveia.atletico.com.br/",
-      "escudo": "escudos/atletico-mineiro.png"
+      "escudo": "escudos/atletico-mineiro.png",
+      "fonte_escudo": "https://atletico.com.br/institucional/identidade/simbolos-e-marcas/"
     },
     {
       "clube": "Athletico Paranaense",
       "estado": "PR",
       "programa": "Sócio Furacão",
       "url": null,
-      "escudo": "escudos/athletico-paranaense.png"
+      "escudo": "escudos/athletico-paranaense.png",
+      "fonte_escudo": "https://www.athletico.com.br/"
     },
     {
       "clube": "Bahia",
       "estado": "BA",
       "programa": "Sócio Esquadrão",
       "url": "https://www.socioesquadrao.com.br/",
-      "escudo": "escudos/bahia.png"
+      "escudo": "escudos/bahia.png",
+      "fonte_escudo": "https://www.esporteclubebahia.com.br/simbolos/escudo-bahia/"
     },
     {
       "clube": "Fortaleza",
       "estado": "CE",
       "programa": "Sócio Fortaleza",
       "url": null,
-      "escudo": "escudos/fortaleza.png"
+      "escudo": "escudos/fortaleza.png",
+      "fonte_escudo": "https://fortalezaec.net/"
     },
     {
       "clube": "Ceará",
       "estado": "CE",
       "programa": "Sócio Vozão",
       "url": "https://sociovozao.com/",
-      "escudo": "escudos/ceara.png"
+      "escudo": "escudos/ceara.png",
+      "fonte_escudo": "https://www.cearasc.com/"
     },
     {
       "clube": "Sport Recife",
       "estado": "PE",
       "programa": "Sócio 87",
       "url": "https://maiordonordeste.com.br/",
-      "escudo": "escudos/sport.png"
+      "escudo": "escudos/sport.png",
+      "fonte_escudo": "https://sportrecife.com.br/"
     },
     {
       "clube": "Vitória",
       "estado": "BA",
       "programa": "Sou Mais Vitória",
       "url": "https://soumaisvitoria.com.br/",
-      "escudo": "escudos/vitoria.png"
+      "escudo": "escudos/vitoria.png",
+      "fonte_escudo": "https://ecvitoria.com.br/"
     },
     {
       "clube": "Coritiba",
       "estado": "PR",
       "programa": "Sócio Coxa",
-      "url": null,
-      "escudo": "escudos/coritiba.png"
+      "url": "https://www.sociocoxa.com.br/",
+      "escudo": "escudos/coritiba.png",
+      "fonte_escudo": "https://www.coritiba.com.br/"
     },
     {
       "clube": "Red Bull Bragantino",
       "estado": "SP",
       "programa": "Sócio Massa Bruta",
       "url": "https://massabruta.com.br/",
-      "escudo": "escudos/red-bull-bragantino.png"
+      "escudo": "escudos/red-bull-bragantino.png",
+      "fonte_escudo": "https://www.redbullbragantino.com.br/"
     }
   ]
 }
