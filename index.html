@@ -40,8 +40,8 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:28px 8px 10px
 <footer>SócioFan • Os números exibidos são referências públicas, não uma consulta em tempo real às bases internas dos clubes.</footer>
 </div>
 <script>
-const CLUBES_URL = "./sociofan-clubes.json";
-const NUMEROS_URL = "./sociofan-numeros.json";
+const CLUBES_URL = "https://raw.githubusercontent.com/Kadanda/Central-da-Torcida/main/socio-clubes.json";
+const NUMEROS_URL = "https://raw.githubusercontent.com/Kadanda/Central-da-Torcida/main/sociofan-numeros.json";
 const $ = id => document.getElementById(id);
 let clubes = [], numeros = {};
 function norm(s){return (s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"")}
