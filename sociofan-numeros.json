@@ -1,0 +1,186 @@
+{
+  "atualizado_em": "2026-12-24",
+  "criterio": "Últimos números públicos encontrados; não representam uma leitura em tempo real dos sistemas dos clubes. Critérios podem variar entre sócios adimplentes, ativos e membros de categorias gratuitas.",
+  "clubes": {
+    "Palmeiras": {
+      "quantidade": 170000,
+      "rotulo": "aprox. 170 mil",
+      "data_referencia": "2026-10-23",
+      "tipo": "associados divulgados",
+      "fonte": "iG Esporte",
+      "fonte_url": "https://esporte.ig.com.br/futebol/2026-10-23/entenda-clubes-brasileiros-impulsionar-socios.html",
+      "estimado": true
+    },
+    "Atlético Mineiro": {
+      "quantidade": 300000,
+      "rotulo": "300 mil",
+      "data_referencia": "2026-10-23",
+      "tipo": "membros do programa (inclui categoria gratuita, conforme divulgação)",
+      "fonte": "iG Esporte",
+      "fonte_url": "https://esporte.ig.com.br/futebol/2026-10-23/entenda-clubes-brasileiros-impulsionar-socios.html",
+      "estimado": false
+    },
+    "Corinthians": {
+      "quantidade": 118545,
+      "rotulo": "118.545",
+      "data_referencia": "2026-01-30",
+      "tipo": "sócios adimplentes",
+      "fonte": "ge / Gato Mestre",
+      "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
+      "estimado": false
+    },
+    "Flamengo": {
+      "quantidade": 118000,
+      "rotulo": "118 mil",
+      "data_referencia": "2026-01-30",
+      "tipo": "sócios adimplentes (número divulgado no levantamento)",
+      "fonte": "ge / Gato Mestre",
+      "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
+      "estimado": true
+    },
+    "Internacional": {
+      "quantidade": 126000,
+      "rotulo": "126 mil",
+      "data_referencia": "2026-10-23",
+      "tipo": "associados divulgados",
+      "fonte": "iG Esporte",
+      "fonte_url": "https://esporte.ig.com.br/futebol/2026-10-23/entenda-clubes-brasileiros-impulsionar-socios.html",
+      "estimado": false
+    },
+    "Grêmio": {
+      "quantidade": 101651,
+      "rotulo": "101.651",
+      "data_referencia": "2026-01-30",
+      "tipo": "sócios adimplentes",
+      "fonte": "ge / Gato Mestre",
+      "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
+      "estimado": false
+    },
+    "Cruzeiro": {
+      "quantidade": 88096,
+      "rotulo": "88.096",
+      "data_referencia": "2026-01-30",
+      "tipo": "sócios adimplentes",
+      "fonte": "ge / Gato Mestre",
+      "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
+      "estimado": false
+    },
+    "Bahia": {
+      "quantidade": 76000,
+      "rotulo": "76 mil",
+      "data_referencia": "2026-01-30",
+      "tipo": "sócios adimplentes",
+      "fonte": "ge / Gato Mestre",
+      "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
+      "estimado": true
+    },
+    "Vasco da Gama": {
+      "quantidade": 67739,
+      "rotulo": "67.739",
+      "data_referencia": "2026-01-30",
+      "tipo": "sócios adimplentes",
+      "fonte": "ge / Gato Mestre",
+      "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
+      "estimado": false
+    },
+    "Santos": {
+      "quantidade": 57836,
+      "rotulo": "57.836",
+      "data_referencia": "2026-01-30",
+      "tipo": "sócios adimplentes",
+      "fonte": "ge / Gato Mestre",
+      "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
+      "estimado": false
+    },
+    "Botafogo": {
+      "quantidade": 52929,
+      "rotulo": "52.929",
+      "data_referencia": "2026-01-30",
+      "tipo": "sócios adimplentes",
+      "fonte": "ge / Gato Mestre",
+      "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
+      "estimado": false
+    },
+    "São Paulo": {
+      "quantidade": 48281,
+      "rotulo": "48.281",
+      "data_referencia": "2026-01-30",
+      "tipo": "sócios adimplentes",
+      "fonte": "ge / Gato Mestre",
+      "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
+      "estimado": false
+    },
+    "Vitória": {
+      "quantidade": 43298,
+      "rotulo": "43.298",
+      "data_referencia": "2026-01-30",
+      "tipo": "sócios adimplentes",
+      "fonte": "ge / Gato Mestre",
+      "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
+      "estimado": false
+    },
+    "Fortaleza": {
+      "quantidade": 40000,
+      "rotulo": "40 mil",
+      "data_referencia": "2026-01-30",
+      "tipo": "sócios adimplentes",
+      "fonte": "ge / Gato Mestre",
+      "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
+      "estimado": true
+    },
+    "Fluminense": {
+      "quantidade": 38932,
+      "rotulo": "38.932",
+      "data_referencia": "2026-01-30",
+      "tipo": "sócios adimplentes",
+      "fonte": "ge / Gato Mestre",
+      "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
+      "estimado": false
+    },
+    "Coritiba": {
+      "quantidade": 35000,
+      "rotulo": "35 mil",
+      "data_referencia": "2026-01-30",
+      "tipo": "sócios adimplentes",
+      "fonte": "ge / Gato Mestre",
+      "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
+      "estimado": true
+    },
+    "Athletico Paranaense": {
+      "quantidade": 33000,
+      "rotulo": "33 mil",
+      "data_referencia": "2026-01-30",
+      "tipo": "sócios adimplentes",
+      "fonte": "ge / Gato Mestre",
+      "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
+      "estimado": true
+    },
+    "Ceará": {
+      "quantidade": 32671,
+      "rotulo": "32.671",
+      "data_referencia": "2026-01-30",
+      "tipo": "sócios adimplentes",
+      "fonte": "ge / Gato Mestre",
+      "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
+      "estimado": false
+    },
+    "Sport Recife": {
+      "quantidade": 23190,
+      "rotulo": "23.190",
+      "data_referencia": "2026-01-30",
+      "tipo": "último número disponível; levantamento informa dado anterior",
+      "fonte": "ge / Gato Mestre",
+      "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
+      "estimado": true
+    },
+    "Red Bull Bragantino": {
+      "quantidade": 10000,
+      "rotulo": "10 mil",
+      "data_referencia": "2026-01-30",
+      "tipo": "estimativa",
+      "fonte": "ge / Gato Mestre",
+      "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
+      "estimado": true
+    }
+  }
+}
