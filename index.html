@@ -56,33 +56,59 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:28px 8px 10px
  <select id="ordem"><option value="desc">Maior número primeiro</option><option value="asc">Menor número primeiro</option><option value="az">Ordem alfabética</option></select>
 </div>
 <main id="lista" class="grid" aria-live="polite"></main>
-<footer>SócioFan • Os números exibidos são referências públicas, não uma consulta em tempo real às bases internas dos clubes.</footer>
+<footer>SócioFan • Números oficiais são identificados por fonte e data; os demais são referências públicas e não representam consulta em tempo real às bases internas dos clubes.</footer>
 </div>
 <script>
 const REPO_RAW = "https://raw.githubusercontent.com/Kadanda/Central-da-Torcida/main/";
 const CLUBES_URL = REPO_RAW + "socio-clubes.json";
 const NUMEROS_URL = REPO_RAW + "sociofan-numeros.json";
-const ESCUDOS_BASE = REPO_RAW;
+const ESCUDOS_BASE = "https://logodetimes.com/wp-content/uploads/";
+const SLUGS_ESCUDOS = {
+  "flamengo":"flamengo", "corinthians":"corinthians", "palmeiras":"palmeiras",
+  "sao paulo":"sao-paulo", "santos":"santos", "vasco da gama":"vasco",
+  "botafogo":"botafogo", "fluminense":"fluminense", "gremio":"gremio",
+  "internacional":"internacional", "cruzeiro":"cruzeiro",
+  "atletico mineiro":"atletico-mineiro", "athletico paranaense":"athletico-paranaense",
+  "bahia":"bahia", "fortaleza":"fortaleza", "ceara":"ceara",
+  "sport recife":"sport-recife", "sport":"sport-recife", "vitoria":"vitoria",
+  "coritiba":"coritiba", "red bull bragantino":"red-bull-bragantino"
+};
+
+// Números publicados diretamente nos sites oficiais/programas dos clubes.
+// Quando existe dado oficial mais recente, ele prevalece sobre o arquivo de referências.
+const NUMEROS_OFICIAIS = {
+  "Atlético Mineiro": { quantidade:300000, rotulo:"300 mil", data_referencia:"2026-10-15", tipo:"sócios divulgados pelo clube", fonte:"Clube Atlético Mineiro", fonte_url:"https://atletico.com.br/galo-na-veia-alcanca-marca-historica-de-300-mil-socios/", estimado:false },
+  "Palmeiras": { quantidade:168000, rotulo:"quase 168 mil", data_referencia:"2026-09-15", tipo:"sócios divulgados pelo clube", fonte:"Palmeiras", fonte_url:"https://www.palmeiras.com.br/noticias/semana-da-torcida-palmeirense-ofertas-exclusivas-para-avanti-pay-palmeirasstore-com-e-nubank-parque-tour/", estimado:true },
+  "Botafogo": { quantidade:28883, rotulo:"28.883", data_referencia:"2026-12-24", tipo:"integrantes exibidos no site do Camisa 7", fonte:"Camisa 7 — site oficial", fonte_url:"https://camisa7.botafogo.com.br/", estimado:false },
+  "Cruzeiro": { quantidade:60411, rotulo:"60.411", data_referencia:"2026-12-24", tipo:"sócios exibidos no site oficial", fonte:"Sócio 5 Estrelas", fonte_url:"https://socio.cruzeiro.com.br/", estimado:false },
+  "Grêmio": { quantidade:103401, rotulo:"103.401", data_referencia:"2026-12-24", tipo:"sócios exibidos no Portal do Associado", fonte:"Portal do Associado — Grêmio", fonte_url:"https://socio.gremio.net/home", estimado:false }
+};
 const $ = id => document.getElementById(id);
 let clubes = [], numeros = {};
 function norm(s){return (s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"")}
 function fmt(n){return Number(n||0).toLocaleString("pt-BR")}
+function normKey(nome){return Object.keys(NUMEROS_OFICIAIS).find(k=>norm(k)===norm(nome))||""}
 function dataBR(s){if(!s)return "Data não informada";const p=s.split("-");return p.length===3?`${p[2]}/${p[1]}/${p[0]}`:s}
 function getDado(nome){
  const alvo=norm(nome);
+ const oficial=Object.keys(NUMEROS_OFICIAIS).find(k=>norm(k)===alvo);
+ if(oficial)return NUMEROS_OFICIAIS[oficial];
  const chave=Object.keys(numeros).find(k=>norm(k)===alvo);
  return chave?numeros[chave]:null;
 }
-function escudoURL(caminho){
- if(!caminho)return "";
- if(/^https?:\/\//i.test(caminho))return caminho;
- return ESCUDOS_BASE + String(caminho).replace(/^\.\//," ").replace(/^\//,"").trim();
+function escudoURL(clube){
+ const caminho=clube?.escudo_url||clube?.escudo||"";
+ if(caminho && /^https?:\/\//i.test(caminho))return caminho;
+ if(caminho)return REPO_RAW + String(caminho).replace(/^\.\//,"").replace(/^\//,"");
+ const chave=String(clube?.clube||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
+ const slug=SLUGS_ESCUDOS[chave]||chave.replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+ return slug?ESCUDOS_BASE+slug+".png":"";
 }
 function iniciais(nome){
  return String(nome||"").split(/\s+/).filter(Boolean).slice(0,2).map(p=>p[0]).join("").toUpperCase();
 }
 function escudoHTML(c){
- const url=escudoURL(c.escudo);
+ const url=escudoURL(c);
  const fallback=`<span class="crest-fallback" ${url?'hidden':''}>${iniciais(c.clube)}</span>`;
  return `<div class="crest" aria-label="Escudo de ${c.clube}">${url?`<img src="${url}" alt="Escudo do ${c.clube}" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false">`:''}${fallback}</div>`;
 }
@@ -93,7 +119,7 @@ function render(){
  const max=Math.max(1,...itens.map(x=>x.d?.quantidade||0));
  $("lista").innerHTML=itens.length?itens.map(({c,d})=>{
    const qtd=d?.quantidade||0, link=c.url||"#", pct=qtd?Math.max(2,qtd/max*100):0;
-   const status=d?(d.estimado?"Estimativa / aproximado":"Número divulgado"):"Sem número localizado";
+   const status=d?(NUMEROS_OFICIAIS[normKey(c.clube)]?"Número oficial do clube":(d.estimado?"Estimativa / aproximado":"Número divulgado")):"Sem número localizado";
    return `<article class="club">
     <div class="clubtop"><div class="clubidentity">${escudoHTML(c)}<div><div class="rank">${qtd?"RANKING • "+fmt(itens.filter(x=>(x.d?.quantidade||0)>qtd).length+1)+"º":"SEM POSIÇÃO"}</div><h3>${c.clube}</h3><div class="program">${c.programa||"Programa de sócio-torcedor"}</div></div></div><span class="tag">${status}</span></div>
     <div class="count">${d?(d.rotulo||fmt(qtd)):"Não divulgado"}</div>
@@ -111,11 +137,12 @@ async function iniciar(){
   const lista=await a.json(), dados=await b.json();
   clubes=lista.clubes||[];numeros=dados.clubes||{};
   $("totalClubes").textContent=fmt(clubes.length);
-  const total=Object.values(numeros).reduce((s,x)=>s+(Number(x.quantidade)||0),0);
+  const ranking=clubes.map(c=>({nome:c.clube,dado:getDado(c.clube)})).filter(x=>x.dado&&Number(x.dado.quantidade)>0);
+  const total=ranking.reduce((s,x)=>s+(Number(x.dado.quantidade)||0),0);
   $("totalSocios").textContent=fmt(total);
-  const topo=Object.entries(numeros).sort((a,b)=>b[1].quantidade-a[1].quantidade)[0];
-  $("lider").textContent=topo?topo[0]:"—";
-  $("notice").textContent=(dados.criterio||"Os números são referências públicas.")+" Atualização do arquivo: "+dataBR(dados.atualizado_em)+".";
+  ranking.sort((a,b)=>Number(b.dado.quantidade)-Number(a.dado.quantidade));
+  $("lider").textContent=ranking[0]?.nome||"—";
+  $("notice").textContent="Números publicados pelos próprios clubes/programas têm prioridade quando disponíveis; os demais usam a última referência pública cadastrada. Atualização do arquivo de referências: "+dataBR(dados.atualizado_em)+".";
   render();
  }catch(e){
   $("notice").textContent="Falha ao carregar os arquivos JSON. Confira se os arquivos socio-clubes.json e sociofan-numeros.json estão publicados no repositório Central-da-Torcida. Detalhe: "+e.message;
