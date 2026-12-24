@@ -1,15 +1,17 @@
 {
-  "atualizado_em": "2026-12-24",
+  "atualizado_em": "2026-12-24T17:27:50.691Z",
   "criterio": "Últimos números públicos encontrados; não representam uma leitura em tempo real dos sistemas dos clubes. Critérios podem variar entre sócios adimplentes, ativos e membros de categorias gratuitas.",
   "clubes": {
     "Palmeiras": {
-      "quantidade": 170000,
-      "rotulo": "aprox. 170 mil",
-      "data_referencia": "2026-10-23",
-      "tipo": "associados divulgados",
-      "fonte": "iG Esporte",
-      "fonte_url": "https://esporte.ig.com.br/futebol/2026-10-23/entenda-clubes-brasileiros-impulsionar-socios.html",
-      "estimado": true
+      "quantidade": 176680,
+      "rotulo": "176.680",
+      "data_referencia": "2026-12-24",
+      "tipo": "número encontrado em página oficial",
+      "fonte": "Avanti Palmeiras",
+      "fonte_url": "https://www.palmeiras.com.br/avanti/",
+      "estimado": false,
+      "evidencia": "176.680 SÓCIOS",
+      "coletado_em": "2026-12-24T17:27:50.691Z"
     },
     "Atlético Mineiro": {
       "quantidade": 300000,
