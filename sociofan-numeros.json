@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T17:27:50.691Z",
+  "atualizado_em": "2026-12-24T17:31:13.807Z",
   "criterio": "Últimos números públicos encontrados; não representam uma leitura em tempo real dos sistemas dos clubes. Critérios podem variar entre sócios adimplentes, ativos e membros de categorias gratuitas.",
   "clubes": {
     "Palmeiras": {
@@ -11,7 +11,7 @@
       "fonte_url": "https://www.palmeiras.com.br/avanti/",
       "estimado": false,
       "evidencia": "176.680 SÓCIOS",
-      "coletado_em": "2026-12-24T17:27:50.691Z"
+      "coletado_em": "2026-12-24T17:31:13.807Z"
     },
     "Atlético Mineiro": {
       "quantidade": 300000,
