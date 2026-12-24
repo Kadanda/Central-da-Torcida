@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR" data-theme="dark">
 <head>
@@ -20,138 +21,513 @@
 body{margin:0;background:var(--bg);color:var(--text)}
 .wrap{max-width:1180px;margin:auto;padding:24px}
 header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:24px}
-.brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;background:#0969da;display:grid;place-items:center;font-size:25px}
-.brand h1{font-size:25px;margin:0}.brand p{margin:3px 0 0;color:var(--muted);font-size:13px}
-button,.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:10px 13px;cursor:pointer;font-weight:650;font:inherit}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:46px;height:46px;background:#0969da;display:grid;place-items:center;font-size:25px}
+.brand h1{font-size:25px;margin:0}
+.brand p{margin:3px 0 0;color:var(--muted);font-size:13px}
+button,.btn{
+  border:1px solid var(--line);background:var(--panel2);color:var(--text);
+  padding:10px 13px;cursor:pointer;font-weight:650;font:inherit;
+}
 button:hover,.btn:hover{border-color:var(--accent)}
-.hero{background:#1f3a56;border:1px solid #31516c;padding:25px;margin-bottom:18px}.hero h2{font-size:clamp(23px,4vw,34px);margin:0 0 8px}.hero p{color:#d3e6f3;margin:0;max-width:760px;line-height:1.5}
-[data-theme="light"] .hero{background:#f6f8fa;border-color:var(--line)}[data-theme="light"] .hero p{color:#57606a}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.stat{background:var(--panel);border:1px solid var(--line);padding:16px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:25px;margin-top:7px}
-.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.toolbar input{flex:1;min-width:210px}.toolbar input,select{background:var(--panel);border:1px solid var(--line);color:var(--text);padding:12px;font:inherit}
+button:disabled{opacity:.55;cursor:wait}
+.hero{background:#1f3a56;border:1px solid #31516c;padding:25px;margin-bottom:18px}
+.hero h2{font-size:clamp(23px,4vw,34px);margin:0 0 8px}
+.hero p{color:#d3e6f3;margin:0;max-width:760px;line-height:1.5}
+[data-theme="light"] .hero{background:#f6f8fa;border-color:var(--line)}
+[data-theme="light"] .hero p{color:#57606a}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.stat{background:var(--panel);border:1px solid var(--line);padding:16px}
+.stat small{color:var(--muted)}
+.stat strong{display:block;font-size:25px;margin-top:7px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.toolbar input{flex:1;min-width:210px}
+.toolbar input,select{
+  background:var(--panel);border:1px solid var(--line);
+  color:var(--text);padding:12px;font:inherit;
+}
 .notice{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--warn);padding:13px 15px;color:var(--muted);font-size:13px;line-height:1.5;margin:14px 0 18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:12px}.club{background:var(--panel);border:1px solid var(--line);padding:15px;min-width:0}
-.clubtop{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.clubidentity{display:flex;align-items:center;gap:12px;min-width:0}.crest{width:54px;height:54px;flex:0 0 54px;display:grid;place-items:center;background:var(--panel2);border:1px solid var(--line);padding:4px}.crest img{display:block;width:100%;height:100%;object-fit:contain}.crest-fallback{font-size:12px;font-weight:800;color:var(--muted)}
-.rank{font-size:12px;color:var(--muted);font-weight:700}.club h3{margin:4px 0 2px;font-size:17px}.program{font-size:12px;color:var(--muted)}.count{font-size:25px;font-weight:800;margin:15px 0 8px;letter-spacing:-.5px}
-.bar{height:8px;background:var(--panel2);overflow:hidden}.bar span{display:block;height:100%;background:var(--accent)}.meta{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:11px;margin-top:9px}
-.tag{display:inline-block;font-size:10px;padding:4px 7px;background:var(--panel2);color:var(--warn);white-space:nowrap;border:1px solid var(--line)}.actions{display:flex;gap:12px;margin-top:13px;flex-wrap:wrap}.actions a{font-size:12px;color:var(--accent);text-decoration:none}.actions a:hover{text-decoration:underline}
-footer{color:var(--muted);font-size:12px;text-align:center;padding:28px 8px 10px}.error{padding:18px;background:var(--panel);border:1px solid #a33;color:var(--text)}.empty{text-align:center;padding:35px;color:var(--muted)}
-@media(max-width:650px){.wrap{padding:15px}.brand h1{font-size:21px}.stats{grid-template-columns:1fr}.hero{padding:19px}.count{font-size:23px}.clubtop{align-items:flex-start}.tag{white-space:normal;text-align:right}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:12px}
+.club{background:var(--panel);border:1px solid var(--line);padding:15px;min-width:0}
+.clubtop{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.clubidentity{display:flex;align-items:center;gap:12px;min-width:0}
+.crest{width:54px;height:54px;flex:0 0 54px;display:grid;place-items:center;background:var(--panel2);border:1px solid var(--line);padding:4px}
+.crest img{display:block;width:100%;height:100%;object-fit:contain}
+.crest-fallback{font-size:12px;font-weight:800;color:var(--muted)}
+.rank{font-size:12px;color:var(--muted);font-weight:700}
+.club h3{margin:4px 0 2px;font-size:17px}
+.program{font-size:12px;color:var(--muted)}
+.count{font-size:25px;font-weight:800;margin:15px 0 8px;letter-spacing:-.5px}
+.bar{height:8px;background:var(--panel2);overflow:hidden}
+.bar span{display:block;height:100%;background:var(--accent)}
+.meta{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:11px;margin-top:9px}
+.tag{display:inline-block;font-size:10px;padding:4px 7px;background:var(--panel2);color:var(--warn);white-space:nowrap;border:1px solid var(--line)}
+.actions{display:flex;gap:12px;margin-top:13px;flex-wrap:wrap}
+.actions a{font-size:12px;color:var(--accent);text-decoration:none}
+.actions a:hover{text-decoration:underline}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:28px 8px 10px}
+.error{padding:18px;background:var(--panel);border:1px solid #a33;color:var(--text)}
+.empty{text-align:center;padding:35px;color:var(--muted)}
+.update-area{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0}
+.update-btn{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:750}
+.update-btn:hover{filter:brightness(1.1);border-color:var(--accent)}
+.update-status{font-size:12px;color:var(--muted);line-height:1.5}
+.update-status.success{color:var(--good)}
+.update-status.error{color:#f85149;border:0;padding:0;background:none}
+@media(max-width:650px){
+  .wrap{padding:15px}
+  .brand h1{font-size:21px}
+  .stats{grid-template-columns:1fr}
+  .hero{padding:19px}
+  .count{font-size:23px}
+  .clubtop{align-items:flex-start}
+  .tag{white-space:normal;text-align:right}
+  .update-area{align-items:flex-start;flex-direction:column}
+  .update-btn{width:100%}
+}
 </style>
 </head>
 <body>
 <div class="wrap">
+
 <header>
- <div class="brand"><div class="logo">⚽</div><div><h1>SócioFan</h1><p>A paixão pelo seu clube em números.</p></div></div>
+ <div class="brand">
+  <div class="logo">⚽</div>
+  <div>
+   <h1>SócioFan</h1>
+   <p>A paixão pelo seu clube em números.</p>
+  </div>
+ </div>
  <button id="themeBtn" type="button">☀️ Tema claro</button>
 </header>
-<section class="hero"><h2>Ranking de sócios-torcedores</h2><p>Compare os números públicos dos clubes cadastrados, encontre seu time e acesse diretamente o programa oficial de sócio-torcedor.</p></section>
+
+<section class="hero">
+ <h2>Ranking de sócios-torcedores</h2>
+ <p>Compare os números públicos dos clubes cadastrados, encontre seu time e acesse diretamente o programa oficial de sócio-torcedor.</p>
+</section>
+
 <section class="stats">
  <div class="stat"><small>Clubes no painel</small><strong id="totalClubes">—</strong></div>
  <div class="stat"><small>Total de associados informados</small><strong id="totalSocios">—</strong></div>
  <div class="stat"><small>Líder do ranking</small><strong id="lider">—</strong></div>
 </section>
+
 <div class="notice" id="notice">Carregando dados…</div>
+
+<div class="update-area">
+ <button class="update-btn" id="atualizarBtn" type="button">
+  ↻ Atualizar informações
+ </button>
+ <span class="update-status" id="updateStatus" aria-live="polite">
+  Atualize o arquivo de números no GitHub.
+ </span>
+</div>
+
 <div class="toolbar">
  <input id="busca" type="search" placeholder="Buscar clube ou programa…">
- <select id="ordem"><option value="desc">Maior número primeiro</option><option value="asc">Menor número primeiro</option><option value="az">Ordem alfabética</option></select>
+ <select id="ordem">
+  <option value="desc">Maior número primeiro</option>
+  <option value="asc">Menor número primeiro</option>
+  <option value="az">Ordem alfabética</option>
+ </select>
 </div>
+
 <main id="lista" class="grid" aria-live="polite"></main>
-<footer>SócioFan • Números oficiais são identificados por fonte e data; os demais são referências públicas e não representam consulta em tempo real às bases internas dos clubes.</footer>
+
+<footer>
+ SócioFan • Números oficiais são identificados por fonte e data; os demais são referências públicas e não representam consulta em tempo real às bases internas dos clubes.
+</footer>
+
 </div>
+
 <script>
 const REPO_RAW = "https://raw.githubusercontent.com/Kadanda/Central-da-Torcida/main/";
 const CLUBES_URL = REPO_RAW + "socio-clubes.json";
 const NUMEROS_URL = REPO_RAW + "sociofan-numeros.json";
+
+const WORKER_URL = "https://atualizarsocios.somosmugiwara.workers.dev/atualizar";
+
 const ESCUDOS_BASE = "https://logodetimes.com/wp-content/uploads/";
+
 const SLUGS_ESCUDOS = {
-  "flamengo":"flamengo", "corinthians":"corinthians", "palmeiras":"palmeiras",
-  "sao paulo":"sao-paulo", "santos":"santos", "vasco da gama":"vasco",
-  "botafogo":"botafogo", "fluminense":"fluminense", "gremio":"gremio",
-  "internacional":"internacional", "cruzeiro":"cruzeiro",
-  "atletico mineiro":"atletico-mineiro", "athletico paranaense":"athletico-paranaense",
-  "bahia":"bahia", "fortaleza":"fortaleza", "ceara":"ceara",
-  "sport recife":"sport-recife", "sport":"sport-recife", "vitoria":"vitoria",
-  "coritiba":"coritiba", "red bull bragantino":"red-bull-bragantino"
+  "flamengo":"flamengo",
+  "corinthians":"corinthians",
+  "palmeiras":"palmeiras",
+  "sao paulo":"sao-paulo",
+  "santos":"santos",
+  "vasco da gama":"vasco",
+  "botafogo":"botafogo",
+  "fluminense":"fluminense",
+  "gremio":"gremio",
+  "internacional":"internacional",
+  "cruzeiro":"cruzeiro",
+  "atletico mineiro":"atletico-mineiro",
+  "athletico paranaense":"athletico-paranaense",
+  "bahia":"bahia",
+  "fortaleza":"fortaleza",
+  "ceara":"ceara",
+  "sport recife":"sport-recife",
+  "sport":"sport-recife",
+  "vitoria":"vitoria",
+  "coritiba":"coritiba",
+  "red bull bragantino":"red-bull-bragantino"
 };
 
-// Números publicados diretamente nos sites oficiais/programas dos clubes.
-// Quando existe dado oficial mais recente, ele prevalece sobre o arquivo de referências.
 const NUMEROS_OFICIAIS = {
-  "Atlético Mineiro": { quantidade:300000, rotulo:"300 mil", data_referencia:"2026-10-15", tipo:"sócios divulgados pelo clube", fonte:"Clube Atlético Mineiro", fonte_url:"https://atletico.com.br/galo-na-veia-alcanca-marca-historica-de-300-mil-socios/", estimado:false },
-  "Palmeiras": { quantidade:168000, rotulo:"quase 168 mil", data_referencia:"2026-09-15", tipo:"sócios divulgados pelo clube", fonte:"Palmeiras", fonte_url:"https://www.palmeiras.com.br/noticias/semana-da-torcida-palmeirense-ofertas-exclusivas-para-avanti-pay-palmeirasstore-com-e-nubank-parque-tour/", estimado:true },
-  "Botafogo": { quantidade:28883, rotulo:"28.883", data_referencia:"2026-12-24", tipo:"integrantes exibidos no site do Camisa 7", fonte:"Camisa 7 — site oficial", fonte_url:"https://camisa7.botafogo.com.br/", estimado:false },
-  "Cruzeiro": { quantidade:60411, rotulo:"60.411", data_referencia:"2026-12-24", tipo:"sócios exibidos no site oficial", fonte:"Sócio 5 Estrelas", fonte_url:"https://socio.cruzeiro.com.br/", estimado:false },
-  "Grêmio": { quantidade:103401, rotulo:"103.401", data_referencia:"2026-12-24", tipo:"sócios exibidos no Portal do Associado", fonte:"Portal do Associado — Grêmio", fonte_url:"https://socio.gremio.net/home", estimado:false }
+  "Atlético Mineiro": {
+    quantidade:300000,
+    rotulo:"300 mil",
+    data_referencia:"2026-10-15",
+    tipo:"sócios divulgados pelo clube",
+    fonte:"Clube Atlético Mineiro",
+    fonte_url:"https://atletico.com.br/galo-na-veia-alcanca-marca-historica-de-300-mil-socios/",
+    estimado:false
+  },
+  "Palmeiras": {
+    quantidade:168000,
+    rotulo:"quase 168 mil",
+    data_referencia:"2026-09-15",
+    tipo:"sócios divulgados pelo clube",
+    fonte:"Palmeiras",
+    fonte_url:"https://www.palmeiras.com.br/noticias/semana-da-torcida-palmeirense-ofertas-exclusivas-para-avanti-pay-palmeirasstore-com-e-nubank-parque-tour/",
+    estimado:true
+  },
+  "Botafogo": {
+    quantidade:28883,
+    rotulo:"28.883",
+    data_referencia:"2026-12-24",
+    tipo:"integrantes exibidos no site do Camisa 7",
+    fonte:"Camisa 7 — site oficial",
+    fonte_url:"https://camisa7.botafogo.com.br/",
+    estimado:false
+  },
+  "Cruzeiro": {
+    quantidade:60411,
+    rotulo:"60.411",
+    data_referencia:"2026-12-24",
+    tipo:"sócios exibidos no site oficial",
+    fonte:"Sócio 5 Estrelas",
+    fonte_url:"https://socio.cruzeiro.com.br/",
+    estimado:false
+  },
+  "Grêmio": {
+    quantidade:103401,
+    rotulo:"103.401",
+    data_referencia:"2026-12-24",
+    tipo:"sócios exibidos no Portal do Associado",
+    fonte:"Portal do Associado — Grêmio",
+    fonte_url:"https://socio.gremio.net/home",
+    estimado:false
+  }
 };
+
 const $ = id => document.getElementById(id);
-let clubes = [], numeros = {};
-function norm(s){return (s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"")}
-function fmt(n){return Number(n||0).toLocaleString("pt-BR")}
-function normKey(nome){return Object.keys(NUMEROS_OFICIAIS).find(k=>norm(k)===norm(nome))||""}
-function dataBR(s){if(!s)return "Data não informada";const p=s.split("-");return p.length===3?`${p[2]}/${p[1]}/${p[0]}`:s}
+
+let clubes = [];
+let numeros = {};
+let dataAtualizacao = "";
+
+function norm(s){
+ return (s||"").normalize("NFD")
+  .replace(/[\u0300-\u036f]/g,"")
+  .toLowerCase()
+  .replace(/[^a-z0-9]/g,"");
+}
+
+function fmt(n){
+ return Number(n||0).toLocaleString("pt-BR");
+}
+
+function normKey(nome){
+ return Object.keys(NUMEROS_OFICIAIS)
+  .find(k=>norm(k)===norm(nome))||"";
+}
+
+function dataBR(s){
+ if(!s)return "Data não informada";
+ const p=s.split("-");
+ return p.length===3?`${p[2]}/${p[1]}/${p[0]}`:s;
+}
+
 function getDado(nome){
  const alvo=norm(nome);
- const oficial=Object.keys(NUMEROS_OFICIAIS).find(k=>norm(k)===alvo);
+
+ const oficial=Object.keys(NUMEROS_OFICIAIS)
+  .find(k=>norm(k)===alvo);
+
  if(oficial)return NUMEROS_OFICIAIS[oficial];
- const chave=Object.keys(numeros).find(k=>norm(k)===alvo);
+
+ const chave=Object.keys(numeros)
+  .find(k=>norm(k)===alvo);
+
  return chave?numeros[chave]:null;
 }
+
 function escudoURL(clube){
  const caminho=clube?.escudo_url||clube?.escudo||"";
+
  if(caminho && /^https?:\/\//i.test(caminho))return caminho;
- if(caminho)return REPO_RAW + String(caminho).replace(/^\.\//,"").replace(/^\//,"");
- const chave=String(clube?.clube||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
- const slug=SLUGS_ESCUDOS[chave]||chave.replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+
+ if(caminho){
+  return REPO_RAW+
+   String(caminho).replace(/^\.\//,"").replace(/^\//,"");
+ }
+
+ const chave=String(clube?.clube||"")
+  .normalize("NFD")
+  .replace(/[\u0300-\u036f]/g,"")
+  .toLowerCase()
+  .trim();
+
+ const slug=SLUGS_ESCUDOS[chave]||
+  chave.replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+
  return slug?ESCUDOS_BASE+slug+".png":"";
 }
+
 function iniciais(nome){
- return String(nome||"").split(/\s+/).filter(Boolean).slice(0,2).map(p=>p[0]).join("").toUpperCase();
+ return String(nome||"")
+  .split(/\s+/)
+  .filter(Boolean)
+  .slice(0,2)
+  .map(p=>p[0])
+  .join("")
+  .toUpperCase();
 }
+
 function escudoHTML(c){
  const url=escudoURL(c);
  const fallback=`<span class="crest-fallback" ${url?'hidden':''}>${iniciais(c.clube)}</span>`;
- return `<div class="crest" aria-label="Escudo de ${c.clube}">${url?`<img src="${url}" alt="Escudo do ${c.clube}" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false">`:''}${fallback}</div>`;
+
+ return `<div class="crest" aria-label="Escudo de ${c.clube}">
+  ${url?`<img src="${url}" alt="Escudo do ${c.clube}" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false">`:''}
+  ${fallback}
+ </div>`;
 }
+
+function atualizarEstatisticas(){
+ $("totalClubes").textContent=fmt(clubes.length);
+
+ const ranking=clubes
+  .map(c=>({nome:c.clube,dado:getDado(c.clube)}))
+  .filter(x=>x.dado&&Number(x.dado.quantidade)>0);
+
+ const total=ranking.reduce(
+  (s,x)=>s+(Number(x.dado.quantidade)||0),0
+ );
+
+ $("totalSocios").textContent=fmt(total);
+
+ ranking.sort(
+  (a,b)=>Number(b.dado.quantidade)-Number(a.dado.quantidade)
+ );
+
+ $("lider").textContent=ranking[0]?.nome||"—";
+}
+
 function render(){
- const termo=norm($("busca").value), modo=$("ordem").value;
- let itens=clubes.map(c=>({c,d:getDado(c.clube)})).filter(x=>norm(x.c.clube+" "+(x.c.programa||"")).includes(termo));
- itens.sort((a,b)=>modo==="az"?a.c.clube.localeCompare(b.c.clube,"pt-BR"):modo==="asc"?(a.d?.quantidade||0)-(b.d?.quantidade||0):(b.d?.quantidade||0)-(a.d?.quantidade||0));
+ const termo=norm($("busca").value);
+ const modo=$("ordem").value;
+
+ let itens=clubes
+  .map(c=>({c,d:getDado(c.clube)}))
+  .filter(x=>norm(x.c.clube+" "+(x.c.programa||"")).includes(termo));
+
+ itens.sort((a,b)=>
+  modo==="az"
+   ?a.c.clube.localeCompare(b.c.clube,"pt-BR")
+   :modo==="asc"
+    ?(a.d?.quantidade||0)-(b.d?.quantidade||0)
+    :(b.d?.quantidade||0)-(a.d?.quantidade||0)
+ );
+
  const max=Math.max(1,...itens.map(x=>x.d?.quantidade||0));
+
  $("lista").innerHTML=itens.length?itens.map(({c,d})=>{
-   const qtd=d?.quantidade||0, link=c.url||"#", pct=qtd?Math.max(2,qtd/max*100):0;
-   const status=d?(NUMEROS_OFICIAIS[normKey(c.clube)]?"Número oficial do clube":(d.estimado?"Estimativa / aproximado":"Número divulgado")):"Sem número localizado";
+   const qtd=d?.quantidade||0;
+   const link=c.url||"#";
+   const pct=qtd?Math.max(2,qtd/max*100):0;
+
+   const status=d?
+    (NUMEROS_OFICIAIS[normKey(c.clube)]?
+      "Número oficial do clube":
+      (d.estimado?"Estimativa / aproximado":"Número divulgado")
+    ):
+    "Sem número localizado";
+
+   const posicao=qtd?
+    itens.filter(x=>(x.d?.quantidade||0)>qtd).length+1:
+    null;
+
    return `<article class="club">
-    <div class="clubtop"><div class="clubidentity">${escudoHTML(c)}<div><div class="rank">${qtd?"RANKING • "+fmt(itens.filter(x=>(x.d?.quantidade||0)>qtd).length+1)+"º":"SEM POSIÇÃO"}</div><h3>${c.clube}</h3><div class="program">${c.programa||"Programa de sócio-torcedor"}</div></div></div><span class="tag">${status}</span></div>
+    <div class="clubtop">
+     <div class="clubidentity">
+      ${escudoHTML(c)}
+      <div>
+       <div class="rank">${qtd?"RANKING • "+fmt(posicao)+"º":"SEM POSIÇÃO"}</div>
+       <h3>${c.clube}</h3>
+       <div class="program">${c.programa||"Programa de sócio-torcedor"}</div>
+      </div>
+     </div>
+     <span class="tag">${status}</span>
+    </div>
+
     <div class="count">${d?(d.rotulo||fmt(qtd)):"Não divulgado"}</div>
     <div class="bar"><span style="width:${pct}%"></span></div>
-    <div class="meta"><span>${d?d.tipo:"Aguardando informação pública"}</span><span>${d?dataBR(d.data_referencia):"—"}</span></div>
-    <div class="actions">${link!=="#"?`<a href="${link}" target="_blank" rel="noopener">Programa oficial ↗</a>`:""} ${d?.fonte_url?`<a href="${d.fonte_url}" target="_blank" rel="noopener">Fonte do número ↗</a>`:""}</div>
+
+    <div class="meta">
+     <span>${d?d.tipo:"Aguardando informação pública"}</span>
+     <span>${d?dataBR(d.data_referencia):"—"}</span>
+    </div>
+
+    <div class="actions">
+     ${link!=="#"?`<a href="${link}" target="_blank" rel="noopener">Programa oficial ↗</a>`:""}
+     ${d?.fonte_url?`<a href="${d.fonte_url}" target="_blank" rel="noopener">Fonte do número ↗</a>`:""}
+    </div>
    </article>`;
  }).join(""):`<div class="empty">Nenhum clube encontrado.</div>`;
 }
+
+async function carregarDados(){
+ const [a,b]=await Promise.all([
+  fetch(CLUBES_URL,{cache:"no-store"}),
+  fetch(NUMEROS_URL,{cache:"no-store"})
+ ]);
+
+ if(!a.ok)throw new Error("Não foi possível carregar socio-clubes.json.");
+ if(!b.ok)throw new Error("Não foi possível carregar sociofan-numeros.json.");
+
+ const lista=await a.json();
+ const dados=await b.json();
+
+ clubes=lista.clubes||[];
+ numeros=dados.clubes||{};
+ dataAtualizacao=dados.atualizado_em||"";
+
+ atualizarEstatisticas();
+ render();
+
+ $("notice").textContent=
+  "Números publicados pelos próprios clubes/programas têm prioridade quando disponíveis; os demais usam a última referência pública cadastrada. Atualização do arquivo de referências: "+
+  dataBR(dataAtualizacao)+".";
+}
+
 async function iniciar(){
  try{
-  const [a,b]=await Promise.all([fetch(CLUBES_URL,{cache:"no-store"}),fetch(NUMEROS_URL,{cache:"no-store"})]);
-  if(!a.ok)throw new Error("Não foi possível carregar socio-clubes.json.");
-  if(!b.ok)throw new Error("Não foi possível carregar sociofan-numeros.json.");
-  const lista=await a.json(), dados=await b.json();
-  clubes=lista.clubes||[];numeros=dados.clubes||{};
-  $("totalClubes").textContent=fmt(clubes.length);
-  const ranking=clubes.map(c=>({nome:c.clube,dado:getDado(c.clube)})).filter(x=>x.dado&&Number(x.dado.quantidade)>0);
-  const total=ranking.reduce((s,x)=>s+(Number(x.dado.quantidade)||0),0);
-  $("totalSocios").textContent=fmt(total);
-  ranking.sort((a,b)=>Number(b.dado.quantidade)-Number(a.dado.quantidade));
-  $("lider").textContent=ranking[0]?.nome||"—";
-  $("notice").textContent="Números publicados pelos próprios clubes/programas têm prioridade quando disponíveis; os demais usam a última referência pública cadastrada. Atualização do arquivo de referências: "+dataBR(dados.atualizado_em)+".";
-  render();
+  await carregarDados();
  }catch(e){
-  $("notice").textContent="Falha ao carregar os arquivos JSON. Confira se os arquivos socio-clubes.json e sociofan-numeros.json estão publicados no repositório Central-da-Torcida. Detalhe: "+e.message;
-  $("lista").innerHTML='<div class="error">Não foi possível montar o ranking. Verifique os endereços dos arquivos JSON no repositório Central-da-Torcida.</div>';
+  $("notice").textContent=
+   "Falha ao carregar os arquivos JSON. Detalhe: "+e.message;
+
+  $("lista").innerHTML=
+   '<div class="error">Não foi possível montar o ranking. Verifique os arquivos JSON do repositório Central-da-Torcida.</div>';
  }
 }
+
+function prepararJSON(){
+ const dados = {
+  atualizado_em:new Date().toISOString().slice(0,10),
+  criterio:
+   "Últimos números públicos cadastrados. Números oficiais e referências externas devem ser diferenciados pela fonte, tipo e data de referência.",
+  clubes:{...numeros}
+ };
+
+ // Incorpora os números que estão cadastrados na página.
+ for(const [nome,dado] of Object.entries(NUMEROS_OFICIAIS)){
+  dados.clubes[nome]={
+   ...dados.clubes[nome],
+   ...dado
+  };
+ }
+
+ return dados;
+}
+
+async function atualizarJSON(){
+ const btn=$("atualizarBtn");
+ const status=$("updateStatus");
+
+ btn.disabled=true;
+ btn.textContent="⏳ Atualizando...";
+ status.className="update-status";
+ status.textContent="Buscando os dados e enviando ao GitHub...";
+
+ try{
+  // Garante que os dados atuais do repositório foram carregados.
+  if(!clubes.length){
+   await carregarDados();
+  }
+
+  const dados=prepararJSON();
+
+  const resposta=await fetch(WORKER_URL,{
+   method:"POST",
+   headers:{
+    "Content-Type":"application/json"
+   },
+   body:JSON.stringify(dados)
+  });
+
+  let resultado={};
+
+  try{
+   resultado=await resposta.json();
+  }catch{
+   throw new Error("O Worker retornou uma resposta inválida.");
+  }
+
+  if(!resposta.ok || !resultado.sucesso){
+   throw new Error(
+    resultado.erro||
+    resultado.message||
+    "Não foi possível gravar o JSON no GitHub."
+   );
+  }
+
+  status.className="update-status success";
+  status.textContent="✓ "+(resultado.mensagem||"JSON atualizado no GitHub!");
+
+  // Atualiza a cópia local e recarrega os dados publicados.
+  numeros=dados.clubes;
+  atualizarEstatisticas();
+  render();
+
+  $("notice").textContent=
+   "Arquivo sociofan-numeros.json atualizado em "+
+   dataBR(dados.atualizado_em)+".";
+
+  // Aguarda a publicação do arquivo no GitHub antes de buscar novamente.
+  setTimeout(async()=>{
+   try{
+    await carregarDados();
+   }catch(e){
+    console.warn("O JSON foi salvo, mas a leitura posterior falhou:",e);
+   }
+  },1800);
+
+ }catch(e){
+  console.error("Erro ao atualizar SócioFan:",e);
+
+  status.className="update-status error";
+  status.textContent="✕ Falha na atualização: "+e.message;
+
+ }finally{
+  btn.disabled=false;
+  btn.textContent="↻ Atualizar informações";
+ }
+}
+
 $("busca").addEventListener("input",render);
 $("ordem").addEventListener("change",render);
-$("themeBtn").addEventListener("click",()=>{const t=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=t;$("themeBtn").textContent=t==="dark"?"☀️ Tema claro":"🌙 Tema escuro";});
+
+$("themeBtn").addEventListener("click",()=>{
+ const t=document.documentElement.dataset.theme==="dark"?"light":"dark";
+ document.documentElement.dataset.theme=t;
+ $("themeBtn").textContent=t==="dark"?"☀️ Tema claro":"🌙 Tema escuro";
+});
+
+$("atualizarBtn").addEventListener("click",atualizarJSON);
+
 iniciar();
 </script>
 </body>
