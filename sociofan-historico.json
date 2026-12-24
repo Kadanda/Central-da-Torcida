@@ -1,1 +1,14 @@
-{}
+{
+  "historico": {
+    "Palmeiras": [
+      {
+        "data": "2026-12-24",
+        "quantidade": 176680,
+        "fonte": "Avanti Palmeiras",
+        "fonte_url": "https://www.palmeiras.com.br/avanti/",
+        "evidencia": "176.680 SÓCIOS"
+      }
+    ]
+  },
+  "atualizado_em": "2026-12-24T17:27:50.691Z"
+}
