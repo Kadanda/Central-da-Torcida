@@ -1,0 +1,168 @@
+{
+  "projeto": "SócioFan",
+  "versao": 1,
+  "atualizado_em": "2026-12-24",
+  "observacao": "Links dos programas informados pelo usuário foram incorporados. Os demais links permanecem conforme o cadastro anterior; endereços devem ser conferidos periodicamente.",
+  "clubes": [
+    {
+      "clube": "Flamengo",
+      "estado": "RJ",
+      "programa": "Nação Sócio-Torcedor",
+      "url": "https://www.flamengo.com.br/seja-socio",
+      "fonte": "Site oficial do Flamengo",
+      "status": "confirmado"
+    },
+    {
+      "clube": "Atlético Mineiro",
+      "estado": "MG",
+      "programa": "Galo na Veia",
+      "url": "https://galonaveia.atletico.com.br/",
+      "fonte": "Portal oficial Galo na Veia",
+      "status": "confirmado"
+    },
+    {
+      "clube": "Internacional",
+      "estado": "RS",
+      "programa": "Sócio Colorado",
+      "url": "https://socio.internacional.com.br/",
+      "fonte": "Link fornecido pelo usuário",
+      "status": "informado_pelo_usuario"
+    },
+    {
+      "clube": "Fluminense",
+      "estado": "RJ",
+      "programa": "Sócio Futebol",
+      "url": "https://nense.com.br/",
+      "fonte": "Link fornecido pelo usuário",
+      "status": "informado_pelo_usuario"
+    },
+    {
+      "clube": "Botafogo",
+      "estado": "RJ",
+      "programa": "Camisa 7",
+      "url": "https://camisa7.botafogo.com.br/",
+      "fonte": "Link fornecido pelo usuário",
+      "status": "informado_pelo_usuario"
+    },
+    {
+      "clube": "Bahia",
+      "estado": "BA",
+      "programa": "Sócio Esquadrão",
+      "url": "https://www.socioesquadrao.com.br/",
+      "fonte": "Portal oficial Sócio Esquadrão",
+      "status": "confirmado"
+    },
+    {
+      "clube": "Red Bull Bragantino",
+      "estado": "SP",
+      "programa": "Massa Bruta",
+      "url": "https://massabruta.com.br/",
+      "fonte": "Portal oficial Massa Bruta",
+      "status": "confirmado"
+    },
+    {
+      "clube": "Corinthians",
+      "estado": "SP",
+      "programa": "Fiel Torcedor",
+      "url": "https://www.fieltorcedor.com.br/",
+      "fonte": "Link fornecido pelo usuário",
+      "status": "informado_pelo_usuario"
+    },
+    {
+      "clube": "Palmeiras",
+      "estado": "SP",
+      "programa": "Avanti Palmeiras",
+      "url": "https://www.palmeiras.com.br/avanti/",
+      "fonte": "Link fornecido pelo usuário",
+      "status": "informado_pelo_usuario"
+    },
+    {
+      "clube": "São Paulo",
+      "estado": "SP",
+      "programa": "Sócio Torcedor",
+      "url": "https://sociotorcedor.com.br/",
+      "fonte": "Link fornecido pelo usuário",
+      "status": "informado_pelo_usuario"
+    },
+    {
+      "clube": "Santos",
+      "estado": "SP",
+      "programa": "Sócio Rei",
+      "url": "https://sociorei.com/",
+      "fonte": "Link fornecido pelo usuário",
+      "status": "informado_pelo_usuario"
+    },
+    {
+      "clube": "Vasco da Gama",
+      "estado": "RJ",
+      "programa": "Sócio Gigante",
+      "url": "https://sociogigante.com/",
+      "fonte": "Link fornecido pelo usuário",
+      "status": "informado_pelo_usuario"
+    },
+    {
+      "clube": "Grêmio",
+      "estado": "RS",
+      "programa": "Sócio Torcedor",
+      "url": null,
+      "fonte": null,
+      "status": "link_oficial_a_confirmar"
+    },
+    {
+      "clube": "Cruzeiro",
+      "estado": "MG",
+      "programa": "Sócio 5 Estrelas",
+      "url": "https://socio.cruzeiro.com.br/",
+      "fonte": "Link fornecido pelo usuário",
+      "status": "informado_pelo_usuario"
+    },
+    {
+      "clube": "Athletico Paranaense",
+      "estado": "PR",
+      "programa": "Sócio Furacão",
+      "url": null,
+      "fonte": null,
+      "status": "link_oficial_a_confirmar"
+    },
+    {
+      "clube": "Fortaleza",
+      "estado": "CE",
+      "programa": "Sócio Fortaleza",
+      "url": null,
+      "fonte": null,
+      "status": "link_oficial_a_confirmar"
+    },
+    {
+      "clube": "Ceará",
+      "estado": "CE",
+      "programa": "Sócio Vozão",
+      "url": "https://sociovozao.com/",
+      "fonte": "Link fornecido pelo usuário",
+      "status": "informado_pelo_usuario"
+    },
+    {
+      "clube": "Sport Recife",
+      "estado": "PE",
+      "programa": "Sócio 87",
+      "url": "https://maiordonordeste.com.br/",
+      "fonte": "Link fornecido pelo usuário",
+      "status": "informado_pelo_usuario"
+    },
+    {
+      "clube": "Vitória",
+      "estado": "BA",
+      "programa": "Sou Mais Vitória",
+      "url": "https://soumaisvitoria.com.br/",
+      "fonte": "Link fornecido pelo usuário",
+      "status": "informado_pelo_usuario"
+    },
+    {
+      "clube": "Coritiba",
+      "estado": "PR",
+      "programa": "Sócio Coxa",
+      "url": null,
+      "fonte": null,
+      "status": "link_oficial_a_confirmar"
+    }
+  ]
+}
