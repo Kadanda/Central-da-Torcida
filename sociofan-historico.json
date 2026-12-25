@@ -1,14 +1,38 @@
-{
-  "historico": {
-    "Palmeiras": [
-      {
-        "data": "2026-12-24",
-        "quantidade": 176681,
-        "fonte": "Avanti Palmeiras",
-        "fonte_url": "https://www.palmeiras.com.br/avanti/",
-        "evidencia": "176.681 SÓCIOS"
-      }
-    ]
+[
+  {
+    "data": "2026-12-25T06:00:30.322Z",
+    "clube": "Athletico Paranaense",
+    "programa": "Sócio Furacão",
+    "sociosAtivos": 32829,
+    "quantidade_detectada": 32829,
+    "divergencia": false,
+    "fonte": "https://socio.athletico.com.br/"
   },
-  "atualizado_em": "2026-12-24T17:41:21.922Z"
-}
+  {
+    "data": "2026-12-25T06:00:30.322Z",
+    "clube": "Santos",
+    "programa": "Sócio Rei",
+    "sociosAtivos": 44508,
+    "quantidade_detectada": null,
+    "divergencia": false,
+    "fonte": "https://sociorei.com/api/v1/numeros?identificador=santos"
+  },
+  {
+    "data": "2026-12-25T06:00:30.322Z",
+    "clube": "Cruzeiro",
+    "programa": "Sócio 5 Estrelas",
+    "sociosAtivos": 59525,
+    "quantidade_detectada": null,
+    "divergencia": false,
+    "fonte": "https://socio.cruzeiro.com.br/api/v1/numeros?identificador=cruzeiro"
+  },
+  {
+    "data": "2026-12-25T06:00:30.322Z",
+    "clube": "Vitória",
+    "programa": "Sou Mais Vitória",
+    "sociosAtivos": 36739,
+    "quantidade_detectada": null,
+    "divergencia": false,
+    "fonte": "https://soumaisvitoria.com.br/api/v1/numeros?identificador=vitoria"
+  }
+]
