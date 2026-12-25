@@ -184,5 +184,43 @@
       "fonte_url": "https://ge.globo.com/google/amp/gato-mestre/noticia/2026/01/30/ranking-de-socios-atletico-mg-corinthians-e-vasco-sobem-palmeiras-e-o-lider.ghtml",
       "estimado": true
     }
+  },
+  "athletico-pr": {
+    "id": "athletico-pr",
+    "clube": "Athletico Paranaense",
+    "programa": "Sócio Furacão",
+    "sociosAtivos": 32829,
+    "displaySocios": "32.829",
+    "fonte": "https://socio.athletico.com.br/",
+    "atualizado_em": "2026-12-25T06:00:30.322Z",
+    "quantidade_validada": true,
+    "observacao": "Número confirmado pelo usuário no site oficial. Coletas divergentes não podem sobrescrever este valor."
+  },
+  "santos": {
+    "id": "santos",
+    "clube": "Santos",
+    "programa": "Sócio Rei",
+    "sociosAtivos": 44508,
+    "displaySocios": "44.508",
+    "fonte": "https://sociorei.com/api/v1/numeros?identificador=santos",
+    "atualizado_em": "2026-12-25T06:00:30.322Z"
+  },
+  "cruzeiro": {
+    "id": "cruzeiro",
+    "clube": "Cruzeiro",
+    "programa": "Sócio 5 Estrelas",
+    "sociosAtivos": 59525,
+    "displaySocios": "59.525",
+    "fonte": "https://socio.cruzeiro.com.br/api/v1/numeros?identificador=cruzeiro",
+    "atualizado_em": "2026-12-25T06:00:30.322Z"
+  },
+  "vitoria": {
+    "id": "vitoria",
+    "clube": "Vitória",
+    "programa": "Sou Mais Vitória",
+    "sociosAtivos": 36739,
+    "displaySocios": "36.739",
+    "fonte": "https://soumaisvitoria.com.br/api/v1/numeros?identificador=vitoria",
+    "atualizado_em": "2026-12-25T06:00:30.322Z"
   }
 }
