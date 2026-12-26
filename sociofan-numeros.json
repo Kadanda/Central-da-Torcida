@@ -192,27 +192,28 @@
     "sociosAtivos": 32829,
     "displaySocios": "32.829",
     "fonte": "https://socio.athletico.com.br/",
-    "atualizado_em": "2026-12-25T06:00:30.322Z",
-    "quantidade_validada": true,
-    "observacao": "Número confirmado pelo usuário no site oficial. Coletas divergentes não podem sobrescrever este valor."
+    "atualizado_em": "2026-12-26T06:00:43.911Z",
+    "origem": "coleta"
   },
   "santos": {
     "id": "santos",
     "clube": "Santos",
     "programa": "Sócio Rei",
-    "sociosAtivos": 44508,
-    "displaySocios": "44.508",
+    "sociosAtivos": 44278,
+    "displaySocios": "44.278",
     "fonte": "https://sociorei.com/api/v1/numeros?identificador=santos",
-    "atualizado_em": "2026-12-25T06:00:30.322Z"
+    "atualizado_em": "2026-12-26T06:00:43.911Z",
+    "origem": "coleta"
   },
   "cruzeiro": {
     "id": "cruzeiro",
     "clube": "Cruzeiro",
     "programa": "Sócio 5 Estrelas",
-    "sociosAtivos": 59525,
-    "displaySocios": "59.525",
+    "sociosAtivos": 59520,
+    "displaySocios": "59.520",
     "fonte": "https://socio.cruzeiro.com.br/api/v1/numeros?identificador=cruzeiro",
-    "atualizado_em": "2026-12-25T06:00:30.322Z"
+    "atualizado_em": "2026-12-26T06:00:43.911Z",
+    "origem": "coleta"
   },
   "vitoria": {
     "id": "vitoria",
@@ -221,6 +222,17 @@
     "sociosAtivos": 36739,
     "displaySocios": "36.739",
     "fonte": "https://soumaisvitoria.com.br/api/v1/numeros?identificador=vitoria",
-    "atualizado_em": "2026-12-25T06:00:30.322Z"
+    "atualizado_em": "2026-12-26T06:00:43.911Z",
+    "origem": "coleta"
+  },
+  "atletico-mineiro": {
+    "id": "atletico-mineiro",
+    "clube": "Atlético Mineiro",
+    "programa": "Galo na Veia",
+    "sociosAtivos": 339174,
+    "displaySocios": "339.174",
+    "fonte": "https://socio.atletico.com.br/client/get-qtd-of-subscriptions",
+    "atualizado_em": "2026-12-26T06:00:43.911Z",
+    "origem": "coleta"
   }
 }
