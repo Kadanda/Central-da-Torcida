@@ -1,8 +1,7 @@
-
 {
   "projeto": "SócioFan",
-  "versao": 4,
-  "atualizado_em": "2026-12-24",
+  "versao": 5,
+  "atualizado_em": "2026-12-26",
   "clubes": [
     {
       "clube": "Flamengo",
@@ -64,7 +63,7 @@
       "clube": "Grêmio",
       "estado": "RS",
       "programa": "Sócio Torcedor Grêmio",
-      "url": null,
+      "url": "https://gremiosocio.com.br/",
       "escudo": "https://logodetimes.com/wp-content/uploads/gremio.png"
     },
     {
@@ -92,7 +91,7 @@
       "clube": "Athletico Paranaense",
       "estado": "PR",
       "programa": "Sócio Furacão",
-      "url": null,
+      "url": "https://socio.athletico.com.br/",
       "escudo": "https://logodetimes.com/wp-content/uploads/athletico-paranaense.png"
     },
     {
@@ -106,7 +105,7 @@
       "clube": "Fortaleza",
       "estado": "CE",
       "programa": "Sócio Fortaleza",
-      "url": null,
+      "url": "https://sociofortaleza.com.br/",
       "escudo": "https://logodetimes.com/wp-content/uploads/fortaleza.png"
     },
     {
@@ -134,7 +133,7 @@
       "clube": "Coritiba",
       "estado": "PR",
       "programa": "Sócio Coxa",
-      "url": null,
+      "url": "https://sociocoxabranca.coritiba.com.br/",
       "escudo": "https://logodetimes.com/wp-content/uploads/coritiba.png"
     },
     {
@@ -143,6 +142,104 @@
       "programa": "Sócio Massa Bruta",
       "url": "https://massabruta.com.br/",
       "escudo": "https://logodetimes.com/wp-content/uploads/red-bull-bragantino.png"
+    },
+    {
+      "clube": "Remo",
+      "estado": "PA",
+      "programa": "Fenômeno Azul",
+      "url": "https://fenomenoazul.com.br/",
+      "escudo": null
+    },
+    {
+      "clube": "Paysandu",
+      "estado": "PA",
+      "programa": "Payxão",
+      "url": "https://www.payxao.com.br/",
+      "escudo": null
+    },
+    {
+      "clube": "Goiás",
+      "estado": "GO",
+      "programa": "Sócio Esmeralda",
+      "url": "https://socioesmeralda.com.br/",
+      "escudo": null
+    },
+    {
+      "clube": "Vila Nova",
+      "estado": "GO",
+      "programa": "Sócio Tigrão",
+      "url": "https://vilanova.acessofacil.digital/home/",
+      "escudo": null
+    },
+    {
+      "clube": "Atlético Goianiense",
+      "estado": "GO",
+      "programa": "Meu Dragão",
+      "url": "https://www.meudragao.com/",
+      "escudo": null
+    },
+    {
+      "clube": "CRB",
+      "estado": "AL",
+      "programa": "Sócio Galo Fiel",
+      "url": "https://sociogalofiel.com.br/",
+      "escudo": null
+    },
+    {
+      "clube": "Avaí",
+      "estado": "SC",
+      "programa": "Sócio Leão da Ilha",
+      "url": "https://socio-avai.futebolcard.com/",
+      "escudo": null
+    },
+    {
+      "clube": "Chapecoense",
+      "estado": "SC",
+      "programa": "Sócio Condá",
+      "url": "https://chapecoense.com/socio-conda/",
+      "escudo": null
+    },
+    {
+      "clube": "Criciúma",
+      "estado": "SC",
+      "programa": "Sócio Carvoeiro",
+      "url": "https://www.sociocarvoeiro.com.br/",
+      "escudo": null
+    },
+    {
+      "clube": "Juventude",
+      "estado": "RS",
+      "programa": "Sócio Jaconero",
+      "url": "https://sociojaconero.com.br/",
+      "escudo": null
+    },
+    {
+      "clube": "Botafogo-SP",
+      "estado": "SP",
+      "programa": "Botafanáticos",
+      "url": "https://botafanaticos.com.br/",
+      "escudo": null
+    },
+    {
+      "clube": "ABC",
+      "estado": "RN",
+      "programa": "Nosso Povo",
+      "url": "https://www.socionossopovo.com.br/",
+      "escudo": null
+    },
+    {
+      "clube": "Botafogo-PB",
+      "estado": "PB",
+      "programa": "Sócio-Torcedor",
+      "url": "https://botafogopb.ingressosa.com.br/",
+      "escudo": null
+    },
+    {
+      "clube": "Santa Cruz",
+      "estado": "PE",
+      "programa": "Sócio Coral",
+      "url": "https://www.santacruzpe.com.br/",
+      "escudo": null
     }
   ]
 }
