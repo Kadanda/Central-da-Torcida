@@ -4,27 +4,6 @@
   "atualizado_em": "2026-12-26",
   "clubes": [
     {
-      "clube": "Flamengo",
-      "estado": "RJ",
-      "programa": "Nação Sócio-Torcedor",
-      "url": "https://www.flamengo.com.br/seja-socio",
-      "escudo": "https://logodetimes.com/wp-content/uploads/flamengo.png"
-    },
-    {
-      "clube": "Corinthians",
-      "estado": "SP",
-      "programa": "Fiel Torcedor",
-      "url": "https://www.fieltorcedor.com.br/",
-      "escudo": "https://logodetimes.com/wp-content/uploads/corinthians.png"
-    },
-    {
-      "clube": "Palmeiras",
-      "estado": "SP",
-      "programa": "Avanti Palmeiras",
-      "url": "https://www.palmeiras.com.br/avanti/",
-      "escudo": "https://logodetimes.com/wp-content/uploads/palmeiras.png"
-    },
-    {
       "clube": "São Paulo",
       "estado": "SP",
       "programa": "Sócio Torcedor",
@@ -65,13 +44,6 @@
       "programa": "Sócio Torcedor Grêmio",
       "url": "https://gremiosocio.com.br/",
       "escudo": "https://logodetimes.com/wp-content/uploads/gremio.png"
-    },
-    {
-      "clube": "Internacional",
-      "estado": "RS",
-      "programa": "Sócio Colorado",
-      "url": "https://socio.internacional.com.br/",
-      "escudo": "https://logodetimes.com/wp-content/uploads/internacional.png"
     },
     {
       "clube": "Cruzeiro",
