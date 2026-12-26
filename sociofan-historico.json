@@ -34,5 +34,29 @@
     "quantidade_detectada": null,
     "divergencia": false,
     "fonte": "https://soumaisvitoria.com.br/api/v1/numeros?identificador=vitoria"
+  },
+  {
+    "data": "2026-12-26T06:00:43.911Z",
+    "clube": "Atlético Mineiro",
+    "programa": "Galo na Veia",
+    "sociosAtivos": 339174,
+    "origem": "coleta",
+    "fonte": "https://socio.atletico.com.br/client/get-qtd-of-subscriptions"
+  },
+  {
+    "data": "2026-12-26T06:00:43.911Z",
+    "clube": "Santos",
+    "programa": "Sócio Rei",
+    "sociosAtivos": 44278,
+    "origem": "coleta",
+    "fonte": "https://sociorei.com/api/v1/numeros?identificador=santos"
+  },
+  {
+    "data": "2026-12-26T06:00:43.911Z",
+    "clube": "Cruzeiro",
+    "programa": "Sócio 5 Estrelas",
+    "sociosAtivos": 59520,
+    "origem": "coleta",
+    "fonte": "https://socio.cruzeiro.com.br/api/v1/numeros?identificador=cruzeiro"
   }
 ]
