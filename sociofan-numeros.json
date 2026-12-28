@@ -192,7 +192,7 @@
     "sociosAtivos": 32829,
     "displaySocios": "32.829",
     "fonte": "https://socio.athletico.com.br/",
-    "atualizado_em": "2026-12-26T06:00:43.911Z",
+    "atualizado_em": "2026-12-28T06:00:28.514Z",
     "origem": "coleta"
   },
   "santos": {
@@ -209,10 +209,10 @@
     "id": "cruzeiro",
     "clube": "Cruzeiro",
     "programa": "Sócio 5 Estrelas",
-    "sociosAtivos": 59520,
-    "displaySocios": "59.520",
+    "sociosAtivos": 59469,
+    "displaySocios": "59.469",
     "fonte": "https://socio.cruzeiro.com.br/api/v1/numeros?identificador=cruzeiro",
-    "atualizado_em": "2026-12-26T06:00:43.911Z",
+    "atualizado_em": "2026-12-28T06:00:28.514Z",
     "origem": "coleta"
   },
   "vitoria": {
@@ -229,10 +229,10 @@
     "id": "atletico-mineiro",
     "clube": "Atlético Mineiro",
     "programa": "Galo na Veia",
-    "sociosAtivos": 339174,
-    "displaySocios": "339.174",
+    "sociosAtivos": 339294,
+    "displaySocios": "339.294",
     "fonte": "https://socio.atletico.com.br/client/get-qtd-of-subscriptions",
-    "atualizado_em": "2026-12-26T06:00:43.911Z",
+    "atualizado_em": "2026-12-28T06:00:28.514Z",
     "origem": "coleta"
   }
 }
