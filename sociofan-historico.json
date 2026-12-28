@@ -58,5 +58,21 @@
     "sociosAtivos": 59520,
     "origem": "coleta",
     "fonte": "https://socio.cruzeiro.com.br/api/v1/numeros?identificador=cruzeiro"
+  },
+  {
+    "data": "2026-12-28T06:00:28.514Z",
+    "clube": "Cruzeiro",
+    "programa": "Sócio 5 Estrelas",
+    "sociosAtivos": 59469,
+    "origem": "coleta",
+    "fonte": "https://socio.cruzeiro.com.br/api/v1/numeros?identificador=cruzeiro"
+  },
+  {
+    "data": "2026-12-28T06:00:28.514Z",
+    "clube": "Atlético Mineiro",
+    "programa": "Galo na Veia",
+    "sociosAtivos": 339294,
+    "origem": "coleta",
+    "fonte": "https://socio.atletico.com.br/client/get-qtd-of-subscriptions"
   }
 ]
