@@ -199,10 +199,10 @@
     "id": "santos",
     "clube": "Santos",
     "programa": "Sócio Rei",
-    "sociosAtivos": 44278,
-    "displaySocios": "44.278",
+    "sociosAtivos": 44725,
+    "displaySocios": "44.725",
     "fonte": "https://sociorei.com/api/v1/numeros?identificador=santos",
-    "atualizado_em": "2026-12-26T06:00:43.911Z",
+    "atualizado_em": "2026-12-29T06:00:34.335Z",
     "origem": "coleta"
   },
   "cruzeiro": {
