@@ -74,5 +74,13 @@
     "sociosAtivos": 339294,
     "origem": "coleta",
     "fonte": "https://socio.atletico.com.br/client/get-qtd-of-subscriptions"
+  },
+  {
+    "data": "2026-12-29T06:00:34.335Z",
+    "clube": "Santos",
+    "programa": "Sócio Rei",
+    "sociosAtivos": 44725,
+    "origem": "coleta",
+    "fonte": "https://sociorei.com/api/v1/numeros?identificador=santos"
   }
 ]
