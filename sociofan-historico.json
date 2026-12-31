@@ -82,5 +82,13 @@
     "sociosAtivos": 44725,
     "origem": "coleta",
     "fonte": "https://sociorei.com/api/v1/numeros?identificador=santos"
+  },
+  {
+    "data": "2026-12-31T06:00:27.481Z",
+    "clube": "CRB",
+    "programa": "Sócio Galo Fiel",
+    "sociosAtivos": 21249,
+    "origem": "texto_pagina",
+    "fonte": "https://sociogalofiel.com.br/"
   }
 ]
