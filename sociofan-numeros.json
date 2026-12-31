@@ -234,5 +234,15 @@
     "fonte": "https://socio.atletico.com.br/client/get-qtd-of-subscriptions",
     "atualizado_em": "2026-12-28T06:00:28.514Z",
     "origem": "coleta"
+  },
+  "crb": {
+    "id": "crb",
+    "clube": "CRB",
+    "programa": "Sócio Galo Fiel",
+    "sociosAtivos": 21249,
+    "displaySocios": "21.249",
+    "fonte": "https://sociogalofiel.com.br/",
+    "atualizado_em": "2026-12-31T06:00:27.481Z",
+    "origem": "texto_pagina"
   }
 }
