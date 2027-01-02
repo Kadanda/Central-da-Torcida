@@ -90,5 +90,13 @@
     "sociosAtivos": 21249,
     "origem": "texto_pagina",
     "fonte": "https://sociogalofiel.com.br/"
+  },
+  {
+    "data": "2027-01-02T06:00:28.004Z",
+    "clube": "Atlético Mineiro",
+    "programa": "Galo na Veia",
+    "sociosAtivos": 339992,
+    "origem": "coleta",
+    "fonte": "https://socio.atletico.com.br/client/get-qtd-of-subscriptions"
   }
 ]
